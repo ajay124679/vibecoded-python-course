@@ -1,0 +1,17 @@
+# Local editor and tool settings
+.claude/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
